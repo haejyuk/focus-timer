@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 사용자 데이터 (세션 기록은 각자 로컬에 보관)
+sessions.json
+
+# 에디터
+.vscode/
+.idea/
+*.swp
